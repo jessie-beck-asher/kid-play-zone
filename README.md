@@ -49,7 +49,3 @@ src/
 ---
 
 _Concept redesign for portfolio demonstration. Not affiliated with any existing business. Phone/email/pricing details beyond public admission info are illustrative placeholders._
-# kid-play-zone
-# kid-play-zone
-# kid-play-zone
-# kid-play-zone

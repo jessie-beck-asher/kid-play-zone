@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:49907)",
+      "Bash(rm -f leaf.svg.png)",
+      "Bash(qlmanage -t -s 512 -o . leaf.svg)",
+      "Bash(find /Users/jessieasher/Github/kid-play-zone-parent -not -path \"*/node_modules/*\" -not -path \"*/dist/*\" \\\\\\( -iname \"*.png\" -o -iname \"*.svg\" -o -iname \"*.webp\" -o -iname \"*.jpg\" \\\\\\) | head -40)",
+      "Bash(ls -lt ~/Downloads | head -25)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5183/)",
+      "Read(//Users/jessieasher/Library/Caches/ms-playwright/**)",
+      "Read(//Users/jessieasher/Library/Caches/ms-playwright/chromium-1223/**)",
+      "Bash(grep -i \"chromium$\\\\|Chromium$\")",
+      "Bash(lsof -nP -iTCP:5173-5177 -sTCP:LISTEN)",
+      "Bash(ps -o pid,command -p 15216,22507,31056,40344,41684)",
+      "Bash(kill 15216 22507 31056 40344 41684)",
+      "Bash(command grep -n \"^\\\\s*/\\\\*.*[:;].*\\\\*/\\\\s*$\\\\|^\\\\s*--sunny-deep: #e63e56\" src/styles/index.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:60635/)"
+    ]
+  }
+}
